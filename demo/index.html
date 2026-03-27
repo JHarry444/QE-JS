@@ -1,0 +1,109 @@
+<!-- DTD - Doc Type Definition (HTML version) -->
+<!DOCTYPE html>
+<!-- html -> covers the whole page -->
+<html lang="en">
+<!-- head -> metadata (info about the page) -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro</title>
+    <script>
+        // console.error("OOPS!");
+        // this is JS
+        // ctrl + /
+
+        //  strings have ""
+        // numbers don't
+        let name = "Jordan";
+        let age = 32;
+        let specialism = "Java";
+
+        console.log("YO!");
+        {
+            // {} creates a 'scope' and names should be unique 
+            // in each 'scope'
+            let a = 12;
+        }
+        {
+            let a = 24;
+        }
+
+        function add(a, b) {
+            return a + b;
+        }
+
+        function add(a, b) {
+            let sum = a + b;
+            return sum;
+        }
+
+        function subtract(a, b) {
+            return a - b;
+        }
+
+        alert("Hello!");
+
+        function myFunc() {
+            debugger
+            let num = prompt("Enter a number from 1 - 10:");
+            let parsedNum = parseInt(num);
+            // if number is 'valid' (between 1 - 10) print it,
+            // otherwise inform the user of their mistake
+            if (parsedNum < 1 || parsedNum > 10) {
+                console.log("Invalid number:", parsedNum);
+                return; // a return with no value just STOPS the func
+            } else {
+                console.log("NUM:", parsedNum);
+            }
+
+            let num2 = prompt("Enter a number from 1 - 10:");
+            let parsedNum2 = parseInt(num2);
+            // if number is 'valid' (between 1 - 10) print it,
+            // otherwise inform the user of their mistake
+            if (parsedNum2 < 1 || parsedNum2 > 10) {
+                console.log("Invalid number:", parsedNum2);
+            } else {
+                console.log("NUM:", parsedNum2);
+            }
+        }
+
+        myFunc();
+        myFunc();
+
+
+
+
+        // Create two variables (num1 and num2)
+        // using prompt() set the values for those variables
+        // log/alert to show the sum of those two variables
+
+        // Create a function called myFunc AROUND the code you just wrote
+        // Call that function with its name
+    </script>
+    <script src="./index.js"></script>
+
+    <style>
+        /* selector (what it applies to, h2's in this case) */
+        h2 {
+            /* property: value */
+            color: blue;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<!-- body -> content (the bits you can see) -->
+
+<body>
+    <input type="text">
+    <h1>Header 1</h1>
+    <h2>Header 2</h2>
+    <h3>Header 3</h3>
+    <h4>Header 4</h4>
+    <h5>Header 5</h5>
+    <h6>Header 6</h6>
+
+    <a href="./page2.html">Page 2</a>
+</body>
+
+</html>
